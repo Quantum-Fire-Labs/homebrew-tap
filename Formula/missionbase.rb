@@ -1,7 +1,7 @@
 class Missionbase < Formula
   desc "Missionbase CLI (missionbase-agent) and cross-platform agent runner (missionbase-runner)"
   homepage "https://dash.missionbase.app"
-  version "0.43.0"
+  version "0.44.0"
   license "MIT"
 
   depends_on "python@3.12"
@@ -29,7 +29,7 @@ class Missionbase < Formula
   end
 
   resource "missionbase-runner" do
-    url "https://github.com/Quantum-Fire-Labs/missionbase-releases/releases/download/v0.43.0/missionbase-runner"
+    url "https://github.com/Quantum-Fire-Labs/missionbase-releases/releases/download/v0.44.0/missionbase-runner"
     sha256 "REPLACE_WITH_RUNNER_SHA256"
   end
 
