@@ -1,7 +1,7 @@
 class Missionbase < Formula
   desc "Missionbase CLI (missionbase-agent) and cross-platform agent runner (missionbase-runner)"
   homepage "https://dash.missionbase.app"
-  version "0.44.0"
+  version "0.45.0"
   license "MIT"
 
   depends_on "python@3.12"
@@ -9,28 +9,28 @@ class Missionbase < Formula
   on_macos do
     on_arm do
       url "https://github.com/Quantum-Fire-Labs/missionbase-releases/releases/download/v#{version}/missionbase-agent-darwin-arm64"
-      sha256 "6a1a5a516e488363f709c68789a0c883d85a2d45208c4ff6008ed1d98a7409c1"
+      sha256 "2c323814cc5f323b75c6e8df8b2dc1debb4f37e11cf4ccab8a36f705ad1fe101"
     end
     on_intel do
       url "https://github.com/Quantum-Fire-Labs/missionbase-releases/releases/download/v#{version}/missionbase-agent-darwin-amd64"
-      sha256 "c455105ef23305091e803b79cab3ecca7a25008ff1cee461eb023738b710bcc1"
+      sha256 "b9c2f9163c0930045d59bf92b47e5a9150cc16a25e2fae6e39ab9afe1ab1da6f"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Quantum-Fire-Labs/missionbase-releases/releases/download/v#{version}/missionbase-agent-linux-arm64"
-      sha256 "cb831c93f3aabab4822433326ab5c00cf6a6782682eb9ff783183434b5bf4960"
+      sha256 "c958fb07bdf07b3f43ddcf453b7afaf45a660624f39b47c4083b1294894abc41"
     end
     on_intel do
       url "https://github.com/Quantum-Fire-Labs/missionbase-releases/releases/download/v#{version}/missionbase-agent-linux-amd64"
-      sha256 "48594bd312a322cbcf2545178f6516a6ff2f003085188962effdbb1e7386bdd0"
+      sha256 "3029b23b79521613fc367aad9ca5fc4a121fd0891b1c97480c3901b2b85080bf"
     end
   end
 
   resource "missionbase-runner" do
-    url "https://github.com/Quantum-Fire-Labs/missionbase-releases/releases/download/v0.44.0/missionbase-runner"
-    sha256 "d1677b44995b86bf110b7eb2a20d3157ad05b46ea9300b8aad2121a8fb7610b3"
+    url "https://github.com/Quantum-Fire-Labs/missionbase-releases/releases/download/v0.45.0/missionbase-runner"
+    sha256 "058f3b483427beb2cb2b501557f70c90713098ce3f7031e8a4d7277160e77ff8"
   end
 
   def install
